@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0070f3">
+    <meta name="color-scheme" content="light dark">
+    <title>My Meals - Meal Planner</title>
+    <meta name="description" content="Manage your meals and track expiry dates.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🍽️</text></svg>">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <noscript>
+        <div style="text-align: center; padding: 40px; background: #fef2f2; border: 2px solid #ef4444; border-radius: 8px; margin: 20px;">
+            <h2 style="color: #991b1b;">JavaScript Required</h2>
+            <p style="color: #7f1d1d;">This application requires JavaScript to function. Please enable JavaScript in your browser settings.</p>
+        </div>
+    </noscript>
+    <a href="#app" class="skip-link">Skip to main content</a>
+    <button id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <span class="theme-icon">🌙</span>
+    </button>
+    <main id="app">
+        <div id="meals-section">
+            <div class="header-actions">
+                <h1>My Meals</h1>
+                <div class="header-buttons">
+                    <button id="batch-select-btn" aria-label="Select multiple meals" style="display: none;">
+                        Select Multiple
+                    </button>
+                    <button id="batch-delete-btn" aria-label="Delete selected meals" class="delete-btn" style="display: none;">
+                        Delete Selected
+                    </button>
+                    <button id="sign-out-btn" aria-label="Sign out">Sign Out</button>
+                </div>
+            </div>
+            
+            <div class="meal-controls">
+                <input 
+                    type="search" 
+                    id="meal-search" 
+                    placeholder="Search meals..."
+                    aria-label="Search meals">
+                
+                <select id="meal-sort" aria-label="Sort meals by">
+                    <option value="date-desc">Newest first</option>
+                    <option value="date-asc">Oldest first</option>
+                    <option value="expiry-asc">Expiring soon</option>
+                    <option value="name-asc">Name (A-Z)</option>
+                    <option value="name-desc">Name (Z-A)</option>
+                </select>
+                
+                <select id="meal-filter" aria-label="Filter meals">
+                    <option value="all">All meals</option>
+                    <option value="expiring">Expiring soon</option>
+                    <option value="expired">Expired</option>
+                    <option value="fresh">Fresh</option>
+                </select>
+            </div>
+            
+            <div id="add-meal">
+                <h3>Add New Meal</h3>
+                <form id="add-meal-form" novalidate>
+                    <label for="meal-name" class="sr-only">Meal name</label>
+                    <input 
+                        type="text" 
+                        id="meal-name" 
+                        placeholder="Meal name" 
+                        required
+                        aria-label="Meal name">
+                    
+                    <label for="meal-description" class="sr-only">Description</label>
+                    <textarea 
+                        id="meal-description" 
+                        placeholder="Description"
+                        aria-label="Meal description"></textarea>
+                    
+                    <label for="meal-expiry" class="sr-only">Expiry date</label>
+                    <input 
+                        type="date" 
+                        id="meal-expiry"
+                        aria-label="Expiry date">
+                    
+                    <button type="submit" id="add-meal-btn">Add Meal</button>
+                </form>
+            </div>
+
+            <div id="meals-list" role="region" aria-label="Your meals"></div>
+            
+            <div id="pagination" class="pagination hidden"></div>
+        </div>
+    </main>
+
+    <script type="module" src="js/index.js"></script>
+</body>
+</html>

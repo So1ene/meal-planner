@@ -1,0 +1,53 @@
+export const CONFIG = {
+    EXPIRY_WARNING_DAYS: 3,
+    UNDO_TIMEOUT_MS: 5000,
+    TOAST_DURATION_MS: 3000,
+    TOAST_UNDO_DURATION_MS: 5000,
+    MEALS_PER_PAGE: 20,
+    SEARCH_DEBOUNCE_MS: 300,
+    FILTER_SORT_DEBOUNCE_MS: 150,
+    MIN_TOUCH_TARGET_SIZE: 44,
+    MODAL_SHOW_DELAY_MS: 10,
+    FOCUS_DELAY_MS: 100,
+    REDIRECT_DELAY_MS: 1500,
+    TOAST_REMOVE_DELAY_MS: 300,
+    MAX_MEALS_PER_USER: 400,
+    MAX_TOASTS: 5,
+    INFINITE_SCROLL_THRESHOLD: 200
+}
+
+export const MESSAGES = {
+    MEAL_ADDED: 'Meal added successfully!',
+    MEAL_DELETED: 'Meal deleted',
+    MEAL_UPDATED: 'Meal updated!',
+    MEAL_RESTORED: 'Meal restored',
+    NO_MEALS: 'No meals yet. Add your first meal above!',
+    LOADING_MEALS: 'Loading your meals...',
+    FAILED_TO_LOAD: 'Failed to load meals. Please try again.',
+    FAILED_TO_ADD: 'Failed to add meal',
+    FAILED_TO_UPDATE: 'Failed to update meal',
+    FAILED_TO_DELETE: 'Failed to delete meal',
+    FAILED_TO_RESTORE: 'Failed to restore meal',
+    NAME_REQUIRED: 'Please enter a meal name',
+    EXPIRY_PAST: 'Expiry date cannot be in the past',
+    UNEXPECTED_ERROR: 'An unexpected error occurred. Please try again.',
+    REFRESH_ERROR: 'An unexpected error occurred. Please refresh the page.',
+    EMAIL_REQUIRED: 'Please enter your email',
+    INVALID_EMAIL: 'Please enter a valid email address',
+    PASSWORD_REQUIRED: 'Please enter email and password',
+    ALL_FIELDS_REQUIRED: 'Please fill in all fields',
+    PASSWORD_MIN_LENGTH: 'Password must be at least 10 characters',
+    PASSWORDS_NO_MATCH: 'Passwords do not match',
+    PASSWORD_UPDATED: 'Password updated successfully!',
+    FAILED_TO_UPDATE_PASSWORD: 'Failed to update password',
+    FAILED_TO_SIGNOUT: 'Failed to sign out',
+    ACCOUNT_CREATED: 'Account created! Please check your email to verify your account before signing in.',
+    WELCOME_BACK: 'Welcome back!',
+    SIGNED_OUT: 'Signed out successfully',
+    PASSWORD_RESET_SENT: 'Password reset link sent! Check your email.',
+    MAX_MEALS_REACHED: 'Maximum meal limit reached. Please delete some meals before adding new ones.',
+    NETWORK_ERROR: 'You are offline. Please check your internet connection.',
+    SUPABASE_UNAVAILABLE: 'Unable to connect to the server. Please try again later.'
+}
+
+
